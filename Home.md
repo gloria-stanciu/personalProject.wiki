@@ -1,1 +1,3 @@
-Welcome to the personalProject wiki!
+# Amounts
+
+This is a money tracking app still in progress...
