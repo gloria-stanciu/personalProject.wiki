@@ -1,3 +1,6 @@
-# Amounts
+# Amounts💰
 
-This is a money tracking app still in progress...
+This is a money tracking app build by [@gloria-stanciu](https://github.com/gloria-stanciu)
+
+* PostgreSQL database
+* Backend build with Koa
