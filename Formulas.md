@@ -7,4 +7,6 @@
 * _goals ➟ goals that were set by the user for a period of time_
 
 ### totalDebts = Σ payedDebts + Σ unpayedDebts = Σ debts
+* _payedDebts ➟ debts that have been returned_
+* _unpayedDebts ➟ debts that haven't been returned yet_
 ### totalCosts = Σ costs
