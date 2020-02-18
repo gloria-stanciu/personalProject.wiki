@@ -7,11 +7,11 @@
 * Update user: PUT ➟ _`/api/users/:id`_
 * Delete user: DELETE ➟ _`/api/users/:id`_
 ## InMoney
-* Get all money of a user: GET ➟ _`/api/inMoney/:userId`_
-* Get a money insertion:  GET ➟ _`/api/inMoney/details/:id`_
-* Add money in a user account: POST ➟ _`/api/inMoney/:userId`_
-* Update a money insertion: PUT ➟ _`/api/inMoney/:id`_
-* Delete a money insertion:  DELETE ➟ _`/api/inMoney/:id`_
+* Get all money of a user: GET ➟ _`/api/money/:userId`_
+* Get a money insertion:  GET ➟ _`/api/money/details/:id`_
+* Add money in a user account: POST ➟ _`/api/money/:userId`_
+* Update a money insertion: PUT ➟ _`/api/money/:id`_
+* Delete a money insertion:  DELETE ➟ _`/api/money/:id`_
 ## Costs
 * Get all costs of a user: GET ➟ _`/api/costs/:userId`_
 * Get cost detail:  GET ➟ _`/api/costs/details/:id`_
